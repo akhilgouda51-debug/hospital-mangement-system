@@ -1,0 +1,16 @@
+# Maven generated files
+target/
+
+# H2 local database files
+data/*.mv.db
+data/*.trace.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db

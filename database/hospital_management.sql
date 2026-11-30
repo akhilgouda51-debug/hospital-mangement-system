@@ -1,0 +1,6 @@
+-- H2 is embedded and requires no separate database server.
+-- The application automatically creates/updates the Patients table through JPA.
+-- H2 Console: http://localhost:8080/h2-console
+-- JDBC URL: jdbc:h2:file:./data/hospitaldb
+-- User Name: sa
+-- Password: (leave blank)
