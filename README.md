@@ -1,3 +1,6 @@
+cloud link https://hospital-mangement-system-production.up.railway.app/
+
+
 # 🏥 Hospital Management System
 
 A web-based Hospital Management System developed using Spring Boot. This project provides an easy-to-use dashboard for managing patient records, appointments, and hospital information.
