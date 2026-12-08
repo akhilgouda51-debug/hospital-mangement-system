@@ -5,6 +5,8 @@ A web-based Hospital Management System developed using Spring Boot. This project
 ## 📸 Dashboard Preview
 
 ![Hospital Management System Dashboard](dashboard.jpg)
+![Hospital Management System Dashboard](springboot.jpg)
+
 
 ## 🚀 Technologies Used
 
