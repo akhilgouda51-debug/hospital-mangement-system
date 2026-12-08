@@ -1,4 +1,4 @@
-cloud link https://hospital-mangement-system-production.up.railway.app/
+cloud link akhil-hospital-mangement-system-production.up.railway.app
 
 
 # 🏥 Hospital Management System
