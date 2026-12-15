@@ -8,7 +8,7 @@ A web-based Hospital Management System developed using Spring Boot. This project
 ## 📸 Dashboard Preview
 
 ![Hospital Management System Dashboard](https://github.com/akhilgouda51-debug/hospital-mangement-system/blob/0ec915a0292ff33af5662c87a6182faf83bc75d7/spring1.jpg)
-![Hospital Management System Dashboard]()
+![Hospital Management System Dashboard](https://github.com/akhilgouda51-debug/hospital-mangement-system/blob/6a49047e0bd2af408aad25a4a610655014b1f6ea/spring2.jpg)
 ![Hospital Management System Dashboard]()
 ![Hospital Management System Dashboard]()
 ![Hospital Management System Dashboard]()
